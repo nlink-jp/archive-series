@@ -64,6 +64,7 @@ Projects are grouped by the series they belonged to before they were archived.
 | [csv-editor](https://github.com/nlink-jp/csv-editor) | Go + React (Wails) | CSV/TSV viewer & editor GUI — superseded by grid-edit |
 | [data-agent](https://github.com/nlink-jp/data-agent) | Go + React (Wails) | Data-analysis desktop GUI — superseded by shell-agent-v2 |
 | [gem-transcribe](https://github.com/nlink-jp/gem-transcribe) | Python | Audio transcription CLI on Vertex AI Gemini — superseded by gem-scribe |
+| [markdown-viewer](https://github.com/nlink-jp/markdown-viewer) | Go | Single-binary local Markdown viewer and file browser — renders GFM, Mermaid, and syntax-highlighted code in the browser; served its purpose, no successor |
 | [mcp-guardian](https://github.com/nlink-jp/mcp-guardian) | Go | MCP governance proxy — bridging half superseded by mcp-bridge; the governance layer was never adopted in practice |
 | [quick-translate](https://github.com/nlink-jp/quick-translate) | Swift | macOS menu-bar translation via a local LLM (OpenAI-compatible API) — superseded by instant-translate |
 | [shell-agent](https://github.com/nlink-jp/shell-agent) | Go + Swift | macOS LLM chat & agent — superseded by shell-agent-v2 |

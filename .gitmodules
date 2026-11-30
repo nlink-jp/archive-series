@@ -94,3 +94,6 @@
 [submodule "util/shell-agent-v2"]
 	path = util/shell-agent-v2
 	url = https://github.com/nlink-jp/shell-agent-v2.git
+[submodule "util/markdown-viewer"]
+	path = util/markdown-viewer
+	url = https://github.com/nlink-jp/markdown-viewer.git
